@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T05:35:53.098195+00:00",
+  "updated_at": "2026-12-01T06:38:36.739473+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -104,6 +104,19 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/11/01M88PKDZX3CHKM1YJGMA2WDMW.jpg",
       "end": "2026-12-01T23:59:00+03:00"
+    },
+    {
+      "id": "7cf70b01c8c88afe46a1",
+      "title": "Bursa Büyükşehir Belediyesi Kültür Sanat ve Gelişim Akademisi Tiyatro Bölümü Başvurusu",
+      "start": "2026-11-30T12:00:00+03:00",
+      "venue": "",
+      "city": "Bursa",
+      "district": "",
+      "category": "Tiyatro",
+      "url": "https://www.bursa.bel.tr/etkinlik/bursa-buyuksehir-belediyesi-kultur-sanat-ve-gelisim-akademisi-tiyatro-bolumu-basvurusu",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/11/01M8PSVWFF0AXWCM0DH1S3EDE8.jpeg",
+      "end": "2026-12-20T23:59:00+03:00"
     },
     {
       "id": "27fd0c05d7de58244c25",
