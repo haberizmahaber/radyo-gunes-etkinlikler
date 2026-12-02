@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T06:38:36.739473+00:00",
+  "updated_at": "2026-12-02T06:27:44.359489+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -80,32 +80,6 @@
       "end": "2026-12-31T23:59:00+03:00"
     },
     {
-      "id": "9b21ff62d89ee5ce6a8e",
-      "title": "Kasım Ayı Etkinlik Takvimi",
-      "start": "2026-11-01T12:00:00+03:00",
-      "venue": "",
-      "city": "Bursa",
-      "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/kasim-ayi-etkinlik-takvimi-2",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/11/01M6E664N237Y0RJ4M9QWWF1JW.jpeg",
-      "end": "2026-12-01T23:59:00+03:00"
-    },
-    {
-      "id": "096ff514fee97596c47a",
-      "title": "Gökyüzünde Bir Yıldız, Gönüllerde Bir Güneş: Zeki Müren Anma Konseri",
-      "start": "2026-11-27T12:00:00+03:00",
-      "venue": "Merinos AKKM",
-      "city": "Bursa",
-      "district": "",
-      "category": "Konser",
-      "url": "https://www.bursa.bel.tr/etkinlik/gokyuzunde-bir-yildiz-gonullerde-bir-gunes-zeki-muren-anma-konseri",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/11/01M88PKDZX3CHKM1YJGMA2WDMW.jpg",
-      "end": "2026-12-01T23:59:00+03:00"
-    },
-    {
       "id": "7cf70b01c8c88afe46a1",
       "title": "Bursa Büyükşehir Belediyesi Kültür Sanat ve Gelişim Akademisi Tiyatro Bölümü Başvurusu",
       "start": "2026-11-30T12:00:00+03:00",
@@ -117,6 +91,19 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/11/01M8PSVWFF0AXWCM0DH1S3EDE8.jpeg",
       "end": "2026-12-20T23:59:00+03:00"
+    },
+    {
+      "id": "a70337b6426d1956e50a",
+      "title": "Aralık Ayı Etkinlik Takvimi",
+      "start": "2026-11-30T12:00:00+03:00",
+      "venue": "TÜM ETKİNLİKLER",
+      "city": "Bursa",
+      "district": "",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/aralik-ayi-etkinlik-takvimi",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M8R6884MGAJ402E5Z67T04AH.jpeg",
+      "end": "2027-01-01T23:59:00+03:00"
     },
     {
       "id": "27fd0c05d7de58244c25",
@@ -168,6 +155,19 @@
       "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-2-tiyatro-festivali-genc-meddahlar-gosterisi",
       "source": "https://www.inegol.bel.tr/etkinlikler",
       "image": "https://www.inegol.bel.tr/uploads/2026/11/25/e97618de7a125352a0928fed29ccfa0e67d1cd20.png",
+      "end": ""
+    },
+    {
+      "id": "4f6107549a9c1dac1fb8",
+      "title": "İnegöl Belediyesi 2. Tiyatro Festivali Genç Meddahlar Gösterisi Bilalköy",
+      "start": "2026-12-03T18:00:00+03:00",
+      "venue": "",
+      "city": "Bursa",
+      "district": "İnegöl",
+      "category": "Tiyatro",
+      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-2-tiyatro-festivali-genc-meddahlar-gosterisi",
+      "source": "https://www.inegol.bel.tr/etkinlikler",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/02/2a9361150cad353c6763e101cb5b88d0879b0f83.png",
       "end": ""
     },
     {
