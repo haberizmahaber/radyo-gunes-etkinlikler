@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T06:27:44.359489+00:00",
+  "updated_at": "2026-12-03T06:44:13.333374+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -104,6 +104,19 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M8R6884MGAJ402E5Z67T04AH.jpeg",
       "end": "2027-01-01T23:59:00+03:00"
+    },
+    {
+      "id": "05444ff4f71117ac79bb",
+      "title": "Kadim Ezgiler Konseri",
+      "start": "2026-12-02T12:00:00+03:00",
+      "venue": "Tayyare Kültür Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Konser",
+      "url": "https://www.bursa.bel.tr/etkinlik/kadim-ezgiler-konseri",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M8TWQM4XK18E55CSV84GG774.jpeg",
+      "end": "2026-12-08T23:59:00+03:00"
     },
     {
       "id": "27fd0c05d7de58244c25",
