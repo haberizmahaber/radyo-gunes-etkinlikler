@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:30:41.470343+00:00",
+  "updated_at": "2026-12-05T05:23:00.316197+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -119,19 +119,6 @@
       "end": "2026-12-08T23:59:00+03:00"
     },
     {
-      "id": "4f6107549a9c1dac1fb8",
-      "title": "İnegöl Belediyesi 2. Tiyatro Festivali Genç Meddahlar Gösterisi Bilalköy",
-      "start": "2026-12-03T18:00:00+03:00",
-      "venue": "",
-      "city": "Bursa",
-      "district": "İnegöl",
-      "category": "Tiyatro",
-      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-2-tiyatro-festivali-genc-meddahlar-gosterisi",
-      "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/12/02/2a9361150cad353c6763e101cb5b88d0879b0f83.png",
-      "end": ""
-    },
-    {
       "id": "66db5de0971da1fe3629",
       "title": "İnegöl Belediyesi 2. Tiyatro Festivali Kuvayi Milliye Destanı Yetişkin Tiyatro Oyunu İnegöl Belediyesi Kent Müzesi",
       "start": "2026-12-04T17:00:00+03:00",
@@ -146,9 +133,9 @@
     },
     {
       "id": "845404cc6d54892e2876",
-      "title": "İnegöl Belediyesi 2. Tiyatro Festivali Sokak Tiyatrosu İnegöl Belediyesi Merkez Parkı",
-      "start": "2026-12-05T17:00:00+03:00",
-      "venue": "",
+      "title": "İnegöl Belediyesi 2. Tiyatro Festivali Sokak Tiyatrosu",
+      "start": "2026-12-05T19:15:00+03:00",
+      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
       "city": "Bursa",
       "district": "İnegöl",
       "category": "Tiyatro",
