@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:23:00.316197+00:00",
+  "updated_at": "2026-12-06T05:23:24.242377+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -117,19 +117,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M8TWQM4XK18E55CSV84GG774.jpeg",
       "end": "2026-12-08T23:59:00+03:00"
-    },
-    {
-      "id": "66db5de0971da1fe3629",
-      "title": "İnegöl Belediyesi 2. Tiyatro Festivali Kuvayi Milliye Destanı Yetişkin Tiyatro Oyunu İnegöl Belediyesi Kent Müzesi",
-      "start": "2026-12-04T17:00:00+03:00",
-      "venue": "",
-      "city": "Bursa",
-      "district": "İnegöl",
-      "category": "Tiyatro",
-      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-2-tiyatro-festivali-kuvayi-milliye-destani-yetiskin-tiyatro-oyunu",
-      "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/11/25/c85a9f86461ec94b4ce9f1ea67c27430ec0f7f45.png",
-      "end": ""
     },
     {
       "id": "845404cc6d54892e2876",
