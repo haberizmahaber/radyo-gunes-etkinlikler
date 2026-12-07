@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T05:23:24.242377+00:00",
+  "updated_at": "2026-12-07T05:36:34.557043+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -117,19 +117,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M8TWQM4XK18E55CSV84GG774.jpeg",
       "end": "2026-12-08T23:59:00+03:00"
-    },
-    {
-      "id": "845404cc6d54892e2876",
-      "title": "İnegöl Belediyesi 2. Tiyatro Festivali Sokak Tiyatrosu",
-      "start": "2026-12-05T19:15:00+03:00",
-      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
-      "city": "Bursa",
-      "district": "İnegöl",
-      "category": "Tiyatro",
-      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-2-tiyatro-festivali-sokak-tiyatrosu",
-      "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/11/25/e97b1803fcf55788a7e22f45b8823a5d8ea1b953.png",
-      "end": ""
     },
     {
       "id": "0b8a3246e794018b69ea",
