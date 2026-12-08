@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:36:34.557043+00:00",
+  "updated_at": "2026-12-08T05:25:03.850751+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -117,6 +117,19 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M8TWQM4XK18E55CSV84GG774.jpeg",
       "end": "2026-12-08T23:59:00+03:00"
+    },
+    {
+      "id": "b94bab3a434665a0dca1",
+      "title": "Musâhabât-ı Mûsikîyye",
+      "start": "2026-12-07T12:00:00+03:00",
+      "venue": "Şehir Kütüpanesi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Konferans",
+      "url": "https://www.bursa.bel.tr/etkinlik/musahabat-i-musikiyye-4",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M980TFW2YNRTZRAG3QB86SQC.jpeg",
+      "end": "2026-12-09T23:59:00+03:00"
     },
     {
       "id": "0b8a3246e794018b69ea",
