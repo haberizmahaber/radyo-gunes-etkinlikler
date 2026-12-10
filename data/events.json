@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:57:50.722703+00:00",
+  "updated_at": "2026-12-10T06:03:05.911038+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -106,17 +106,17 @@
       "end": "2027-01-01T23:59:00+03:00"
     },
     {
-      "id": "b94bab3a434665a0dca1",
-      "title": "Musâhabât-ı Mûsikîyye",
-      "start": "2026-12-07T12:00:00+03:00",
-      "venue": "Şehir Kütüpanesi",
+      "id": "d461ef1b839d1f7a726a",
+      "title": "Regaip Kandilimiz Mübarek Olsun",
+      "start": "2026-12-09T12:00:00+03:00",
+      "venue": "",
       "city": "Bursa",
       "district": "",
-      "category": "Konferans",
-      "url": "https://www.bursa.bel.tr/etkinlik/musahabat-i-musikiyye-4",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/regaip-kandilimiz-mubarek-olsun",
       "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M980TFW2YNRTZRAG3QB86SQC.jpeg",
-      "end": "2026-12-09T23:59:00+03:00"
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9F8586VHH1QPRYRHBGR9CRD.jpeg",
+      "end": "2026-12-10T23:59:00+03:00"
     },
     {
       "id": "0b8a3246e794018b69ea",
@@ -132,6 +132,19 @@
       "end": ""
     },
     {
+      "id": "1f628ea2f94aea0f0601",
+      "title": "Eğitim İnegöl Belediyesi 3. PDR Zirvesi",
+      "start": "2026-12-10T09:00:00+03:00",
+      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
+      "city": "Bursa",
+      "district": "İnegöl",
+      "category": "Kültür & Sanat",
+      "url": "https://www.inegol.bel.tr/etkinlik/egitim/inegol-belediyesi-3-pdr-zirvesi",
+      "source": "https://www.inegol.bel.tr/etkinlikler",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/07/5f0e635cd44b5390f3831f1e46ff07c630e73f5b.jpg",
+      "end": ""
+    },
+    {
       "id": "8e1ba3cba989969e613a",
       "title": "İki Bavul Dolusu Çocuk Tiyatro Oyunu 5-12 Yaş",
       "start": "2026-12-12T14:00:00+03:00",
@@ -142,6 +155,19 @@
       "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-sehir-tiyatrosu-iki-bavul-dolusu-cocuk-tiyatro-oyunu-5-12-yas-ucretsiz-biletli-2",
       "source": "https://www.inegol.bel.tr/etkinlikler",
       "image": "https://www.inegol.bel.tr/uploads/2026/11/23/ba0fae8bc10eccd3690fe60d729b4bafc1771df7.png",
+      "end": ""
+    },
+    {
+      "id": "e0987738e682a4a5d2ad",
+      "title": "Genel İnegöl Posof Kültür ve Yardımlaşma Derneği İlahiyatçı Yazar Akın Karadeniz ile İnegöl Konferansı",
+      "start": "2026-12-12T20:00:00+03:00",
+      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
+      "city": "Bursa",
+      "district": "İnegöl",
+      "category": "Kültür & Sanat",
+      "url": "https://www.inegol.bel.tr/etkinlik/seminer/inegol-posof-kultur-ve-yardimlasma-dernegi-ilahiyatci-yazar-akin-karadeniz-ile-inegol-konferansi",
+      "source": "https://www.inegol.bel.tr/etkinlikler",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/09/82e41076c045ad47752c30434a8e0a94a94ec1b2.png",
       "end": ""
     },
     {
@@ -193,7 +219,7 @@
       "category": "Tiyatro",
       "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-sehir-tiyatrosu-kadin-siginagi-yetiskin-tiyatro-oyunu-ucretsiz-biletli-13-3",
       "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/11/23/4864126a0940a15a503839e66de0472029ebaec7.png",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/09/03570c17f44fa47c284fba9c2fa1c41c5358c8e1.png",
       "end": ""
     }
   ]
