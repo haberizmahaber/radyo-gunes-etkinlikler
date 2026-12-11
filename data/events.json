@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T06:03:05.911038+00:00",
+  "updated_at": "2026-12-11T05:58:05.148010+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -89,7 +89,7 @@
       "category": "Tiyatro",
       "url": "https://www.bursa.bel.tr/etkinlik/bursa-buyuksehir-belediyesi-kultur-sanat-ve-gelisim-akademisi-tiyatro-bolumu-basvurusu",
       "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/11/01M8PSVWFF0AXWCM0DH1S3EDE8.jpeg",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/11/01M8PSVWFF0AXWCM0DH1S3EDE8.webp",
       "end": "2026-12-20T23:59:00+03:00"
     },
     {
@@ -102,34 +102,21 @@
       "category": "Kültür & Sanat",
       "url": "https://www.bursa.bel.tr/etkinlik/aralik-ayi-etkinlik-takvimi",
       "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M8R6884MGAJ402E5Z67T04AH.jpeg",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M8R6884MGAJ402E5Z67T04AH.webp",
       "end": "2027-01-01T23:59:00+03:00"
     },
     {
-      "id": "d461ef1b839d1f7a726a",
-      "title": "Regaip Kandilimiz Mübarek Olsun",
-      "start": "2026-12-09T12:00:00+03:00",
+      "id": "7048ccbbbe02d8909a8f",
+      "title": "16. Bursa Uluslararası Fotoğraf Festivali",
+      "start": "2026-12-01T12:00:00+03:00",
       "venue": "",
       "city": "Bursa",
       "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/regaip-kandilimiz-mubarek-olsun",
+      "category": "Festival",
+      "url": "https://www.bursa.bel.tr/etkinlik/16-bursa-uluslararasi-fotograf-festivali",
       "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9F8586VHH1QPRYRHBGR9CRD.jpeg",
-      "end": "2026-12-10T23:59:00+03:00"
-    },
-    {
-      "id": "0b8a3246e794018b69ea",
-      "title": "Son Durak Yetişkin Tiyatro Oyunu",
-      "start": "2026-12-09T20:00:00+03:00",
-      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
-      "city": "Bursa",
-      "district": "İnegöl",
-      "category": "Tiyatro",
-      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-sehir-tiyatrosu-son-durak-yetiskin-tiyatro-oyunu-ucretsiz-biletli-2",
-      "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/11/23/cbf3091c7a122b6ca7e181d30a85b91e57f153ad.png",
-      "end": ""
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FDVHP1DT5TK5YKZA03EPF1.webp",
+      "end": "2026-12-28T23:59:00+03:00"
     },
     {
       "id": "1f628ea2f94aea0f0601",
@@ -143,6 +130,58 @@
       "source": "https://www.inegol.bel.tr/etkinlikler",
       "image": "https://www.inegol.bel.tr/uploads/2026/12/07/5f0e635cd44b5390f3831f1e46ff07c630e73f5b.jpg",
       "end": ""
+    },
+    {
+      "id": "4077f8b294a52d184746",
+      "title": "MUKADDES EMANETLER SERGİSİ BURSA'DA",
+      "start": "2026-12-10T12:00:00+03:00",
+      "venue": "Muradiye El Yazmaları Müzesi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Sergi",
+      "url": "https://www.bursa.bel.tr/etkinlik/mukaddes-emanetler-sergisi-bursada",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FWM2Y8K4VYFB86APCZAK7Z.webp",
+      "end": "2026-12-30T23:59:00+03:00"
+    },
+    {
+      "id": "8843b4883c3001cc05d5",
+      "title": "Aktopraklık Arkeoloji Söyleşisi 9",
+      "start": "2026-12-10T12:00:00+03:00",
+      "venue": "Merinos Tekstil Sanayi Müzesi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Panel-Söyleşi",
+      "url": "https://www.bursa.bel.tr/etkinlik/aktopraklik-arkeoloji-soylesisi-9",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FWRN70S60SAVBA86EJB7NS.webp",
+      "end": "2026-12-20T23:59:00+03:00"
+    },
+    {
+      "id": "908d65b1bc7fdf037e54",
+      "title": "Müzelerin Toplumsal Rolü ve Sürdürülebilirlik Paneli",
+      "start": "2026-12-10T12:00:00+03:00",
+      "venue": "Merinos Akkm Muradiye Salonu",
+      "city": "Bursa",
+      "district": "",
+      "category": "Panel-Söyleşi",
+      "url": "https://www.bursa.bel.tr/etkinlik/muzelerin-toplumsal-rolu-ve-surdurulebilirlik-paneli",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FWE3D79BX4EJQRE897YT45.webp",
+      "end": "2026-12-19T23:59:00+03:00"
+    },
+    {
+      "id": "c589fffac92c3adc9c87",
+      "title": "Arabesk Gecesi",
+      "start": "2026-12-10T12:00:00+03:00",
+      "venue": "Tayyare Kültür Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Konser",
+      "url": "https://www.bursa.bel.tr/etkinlik/arabesk-gecesi",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FGJZKW6T2GP3HG96G20Y88.webp",
+      "end": "2026-12-15T23:59:00+03:00"
     },
     {
       "id": "8e1ba3cba989969e613a",
