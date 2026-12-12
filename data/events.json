@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T05:58:05.148010+00:00",
+  "updated_at": "2026-12-12T05:52:09.511013+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -119,17 +119,43 @@
       "end": "2026-12-28T23:59:00+03:00"
     },
     {
-      "id": "1f628ea2f94aea0f0601",
-      "title": "Eğitim İnegöl Belediyesi 3. PDR Zirvesi",
-      "start": "2026-12-10T09:00:00+03:00",
-      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
+      "id": "401b13b5394c6fb3b93d",
+      "title": "Storytime: Kütüphanede İngilizce Masal Saati!",
+      "start": "2026-12-02T12:00:00+03:00",
+      "venue": "Lala Şahin Paşa Çocuk Kütüphanesi",
       "city": "Bursa",
-      "district": "İnegöl",
-      "category": "Kültür & Sanat",
-      "url": "https://www.inegol.bel.tr/etkinlik/egitim/inegol-belediyesi-3-pdr-zirvesi",
-      "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/12/07/5f0e635cd44b5390f3831f1e46ff07c630e73f5b.jpg",
-      "end": ""
+      "district": "",
+      "category": "Atölye",
+      "url": "https://www.bursa.bel.tr/etkinlik/storytime-kutuphanede-ingilizce-masal-saati",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/assets/logo.png",
+      "end": "2026-12-30T23:59:00+03:00"
+    },
+    {
+      "id": "bd939a5304879f345420",
+      "title": "Ebeveyn & Çocuk Etkinliği: Bir Kitaba Nasıl Varılır?",
+      "start": "2026-12-05T12:00:00+03:00",
+      "venue": "Bursa Şehir Kütüphanesi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Atölye",
+      "url": "https://www.bursa.bel.tr/etkinlik/ebeveyn-cocuk-etkinligi-bir-kitaba-nasil-varilir",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9J2FRA321CSHZYHJYD7TYZG.webp",
+      "end": "2026-12-26T23:59:00+03:00"
+    },
+    {
+      "id": "dbb0bf61fb5cf9b08f46",
+      "title": "Fatma Özbey Güven ile “P4C: Çocuklar İçin Felsefe” Atölyesi!",
+      "start": "2026-12-07T12:00:00+03:00",
+      "venue": "Lala Şahin Paşa Çocuk Kütüphanesi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Atölye",
+      "url": "https://www.bursa.bel.tr/etkinlik/fatma-ozbey-guven-ile-p4c-cocuklar-icin-felsefe-atolyesi",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JBXN1MX87VM81DQFF10TF6.jpg",
+      "end": "2026-12-28T23:59:00+03:00"
     },
     {
       "id": "4077f8b294a52d184746",
@@ -182,6 +208,123 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FGJZKW6T2GP3HG96G20Y88.webp",
       "end": "2026-12-15T23:59:00+03:00"
+    },
+    {
+      "id": "0de3240b3f8b6f2e67bf",
+      "title": "Şeb-i Arûs 'önce insan' Hz. Mevlana'nın 753. Vuslat Yıl Dönümü Özel Programı",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Tayyare Kültür Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/seb-i-arus-4",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9J11SQPWMANVDSFE2HXYFQ3.webp",
+      "end": "2026-12-13T23:59:00+03:00"
+    },
+    {
+      "id": "810f70fb2d0a88adf6f5",
+      "title": "Bursa Felsefe Buluşmaları",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Tayyare Kültür Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Panel-Söyleşi",
+      "url": "https://www.bursa.bel.tr/etkinlik/bursa-felsefe-bulusmalari-3",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JJRF9Y33YRR0T4AZ6WPZWB.webp",
+      "end": "2026-12-12T23:59:00+03:00"
+    },
+    {
+      "id": "bf4faabdc639a419a6a6",
+      "title": "Büyük Macera 3: Çılgın Dostlar - Tayyare Aile Çocuk Sineması",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Tayyare Kültür Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/buyuk-macera-3-cilgin-dostlar-tayyare-aile-cocuk-sinemasi",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JBQ7KEANJFDNWHHHTA4WGJ.webp",
+      "end": "2026-12-12T23:59:00+03:00"
+    },
+    {
+      "id": "0bc515c66928ee34d4e5",
+      "title": "Olasılıklar Masası - Tayyare Atölye Pazarı",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Tayyare Kültür Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Atölye",
+      "url": "https://www.bursa.bel.tr/etkinlik/olasiliklar-masasi-tayyare-atolye-pazari",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JK3V48RC7KRS70XJ4M0X4W.webp",
+      "end": "2026-12-13T23:59:00+03:00"
+    },
+    {
+      "id": "de5b255a095f9f207e61",
+      "title": "Arabesk Gecesi",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Tayyare Kültür Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Konser",
+      "url": "https://www.bursa.bel.tr/etkinlik/arabesk-gecesi",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FGJZKW6T2GP3HG96G20Y88.webp",
+      "end": "2026-12-15T23:59:00+03:00"
+    },
+    {
+      "id": "e3077c111daa48072813",
+      "title": "'Virtüöz' Giuseppe Gibboni Konseri",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Merinos AKKM",
+      "city": "Bursa",
+      "district": "",
+      "category": "Konser",
+      "url": "https://www.bursa.bel.tr/etkinlik/virtuoz-giuseppe-gibboni-konseri",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9J1C8VTW006GD35CNW6GQ37.png",
+      "end": "2026-12-16T23:59:00+03:00"
+    },
+    {
+      "id": "30fecf114688fd7155a1",
+      "title": "16. Bursa Uluslararası Fotoğraf Festivali",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "",
+      "city": "Bursa",
+      "district": "",
+      "category": "Festival",
+      "url": "https://www.bursa.bel.tr/etkinlik/16-bursa-uluslararasi-fotograf-festivali",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FDVHP1DT5TK5YKZA03EPF1.webp",
+      "end": "2026-12-28T23:59:00+03:00"
+    },
+    {
+      "id": "b47213c554b7334d8025",
+      "title": "Yumurtalar Firarda Buz Macerası - Tayyare Çocuk Sineması",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Tayyare Kültür Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/yumurtalar-firarda-buz-macerasi-tayyare-cocuk-sinemasi",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JBW089HZJ5DH1JS9WFENV3.webp",
+      "end": "2026-12-29T23:59:00+03:00"
+    },
+    {
+      "id": "8b1d7309ead70ed1b15e",
+      "title": "Tayyare Pazar Sineması!",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Tayyare Kültür Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/tayyare-pazar-sinemasi",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JC43B591VTQ45SPNGDADHW.webp",
+      "end": "2026-12-20T23:59:00+03:00"
     },
     {
       "id": "8e1ba3cba989969e613a",
@@ -259,6 +402,19 @@
       "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-sehir-tiyatrosu-kadin-siginagi-yetiskin-tiyatro-oyunu-ucretsiz-biletli-13-3",
       "source": "https://www.inegol.bel.tr/etkinlikler",
       "image": "https://www.inegol.bel.tr/uploads/2026/12/09/03570c17f44fa47c284fba9c2fa1c41c5358c8e1.png",
+      "end": ""
+    },
+    {
+      "id": "671b5e7941618937bb68",
+      "title": "Genel İnegöl Belediyesi Felsefe Seminerleri Prof. Dr. A. Kadir ÇÜÇEN ve Dr. Gizem ŞERİFOĞULLARI Akran Zorbalığına Karşı Felsefe Semineri ÜCRETSİZ BİLETSİZ Belediye Binası Konferans",
+      "start": "2026-12-25T19:00:00+03:00",
+      "venue": "",
+      "city": "Bursa",
+      "district": "İnegöl",
+      "category": "Kültür & Sanat",
+      "url": "https://www.inegol.bel.tr/etkinlik/seminer/inegol-belediyesi-felsefe-seminerleri-prof-dr-a-kadir-cucen-ve-dr-gizem-serifogullari-akran-zorbaligina-karsi-felsefe-semineri-ucretsiz-biletsiz",
+      "source": "https://www.inegol.bel.tr/etkinlikler",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/09/a8808e77a0441bf927793220114498e7a829eadf.jpg",
       "end": ""
     }
   ]
