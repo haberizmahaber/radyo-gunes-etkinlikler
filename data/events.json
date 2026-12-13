@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:52:09.511013+00:00",
+  "updated_at": "2026-12-13T06:24:52.927810+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -221,32 +221,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9J11SQPWMANVDSFE2HXYFQ3.webp",
       "end": "2026-12-13T23:59:00+03:00"
-    },
-    {
-      "id": "810f70fb2d0a88adf6f5",
-      "title": "Bursa Felsefe Buluşmaları",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Tayyare Kültür Merkezi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Panel-Söyleşi",
-      "url": "https://www.bursa.bel.tr/etkinlik/bursa-felsefe-bulusmalari-3",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JJRF9Y33YRR0T4AZ6WPZWB.webp",
-      "end": "2026-12-12T23:59:00+03:00"
-    },
-    {
-      "id": "bf4faabdc639a419a6a6",
-      "title": "Büyük Macera 3: Çılgın Dostlar - Tayyare Aile Çocuk Sineması",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Tayyare Kültür Merkezi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/buyuk-macera-3-cilgin-dostlar-tayyare-aile-cocuk-sinemasi",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JBQ7KEANJFDNWHHHTA4WGJ.webp",
-      "end": "2026-12-12T23:59:00+03:00"
     },
     {
       "id": "0bc515c66928ee34d4e5",
