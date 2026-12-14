@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:24:52.927810+00:00",
+  "updated_at": "2026-12-14T06:14:55.704455+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -52,19 +52,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/etkinlik/g986p9xppb4k48g.jpg",
       "end": "2027-05-08T23:59:00+03:00"
-    },
-    {
-      "id": "3164b96d7975d53a7f86",
-      "title": "Bursa’nın Cumhuriyet Albümü: Bir Kentin Ortak Hafızası” fotoğraf sergisi",
-      "start": "2026-10-28T12:00:00+03:00",
-      "venue": "Unesco Meydanı",
-      "city": "Bursa",
-      "district": "",
-      "category": "Sergi",
-      "url": "https://www.bursa.bel.tr/etkinlik/bursanin-cumhuriyet-albumu-bir-kentin-ortak-hafizasi-fotograf-sergisi",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/10/01M6390GJSFKXZXR099A2YNWEV.jpg",
-      "end": "2026-12-13T23:59:00+03:00"
     },
     {
       "id": "331c25c54852068bfe99",
@@ -128,7 +115,7 @@
       "category": "Atölye",
       "url": "https://www.bursa.bel.tr/etkinlik/storytime-kutuphanede-ingilizce-masal-saati",
       "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/assets/logo.png",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9SGVNCWXPSVM7M8QP4DBNXH.jpg",
       "end": "2026-12-30T23:59:00+03:00"
     },
     {
@@ -210,32 +197,6 @@
       "end": "2026-12-15T23:59:00+03:00"
     },
     {
-      "id": "0de3240b3f8b6f2e67bf",
-      "title": "Şeb-i Arûs 'önce insan' Hz. Mevlana'nın 753. Vuslat Yıl Dönümü Özel Programı",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Tayyare Kültür Merkezi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/seb-i-arus-4",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9J11SQPWMANVDSFE2HXYFQ3.webp",
-      "end": "2026-12-13T23:59:00+03:00"
-    },
-    {
-      "id": "0bc515c66928ee34d4e5",
-      "title": "Olasılıklar Masası - Tayyare Atölye Pazarı",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Tayyare Kültür Merkezi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Atölye",
-      "url": "https://www.bursa.bel.tr/etkinlik/olasiliklar-masasi-tayyare-atolye-pazari",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JK3V48RC7KRS70XJ4M0X4W.webp",
-      "end": "2026-12-13T23:59:00+03:00"
-    },
-    {
       "id": "de5b255a095f9f207e61",
       "title": "Arabesk Gecesi",
       "start": "2026-12-11T12:00:00+03:00",
@@ -299,32 +260,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JC43B591VTQ45SPNGDADHW.webp",
       "end": "2026-12-20T23:59:00+03:00"
-    },
-    {
-      "id": "8e1ba3cba989969e613a",
-      "title": "İki Bavul Dolusu Çocuk Tiyatro Oyunu 5-12 Yaş",
-      "start": "2026-12-12T14:00:00+03:00",
-      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
-      "city": "Bursa",
-      "district": "İnegöl",
-      "category": "Tiyatro",
-      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-sehir-tiyatrosu-iki-bavul-dolusu-cocuk-tiyatro-oyunu-5-12-yas-ucretsiz-biletli-2",
-      "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/11/23/ba0fae8bc10eccd3690fe60d729b4bafc1771df7.png",
-      "end": ""
-    },
-    {
-      "id": "e0987738e682a4a5d2ad",
-      "title": "Genel İnegöl Posof Kültür ve Yardımlaşma Derneği İlahiyatçı Yazar Akın Karadeniz ile İnegöl Konferansı",
-      "start": "2026-12-12T20:00:00+03:00",
-      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
-      "city": "Bursa",
-      "district": "İnegöl",
-      "category": "Kültür & Sanat",
-      "url": "https://www.inegol.bel.tr/etkinlik/seminer/inegol-posof-kultur-ve-yardimlasma-dernegi-ilahiyatci-yazar-akin-karadeniz-ile-inegol-konferansi",
-      "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/12/09/82e41076c045ad47752c30434a8e0a94a94ec1b2.png",
-      "end": ""
     },
     {
       "id": "5f212c9b05e7fb4a4522",
