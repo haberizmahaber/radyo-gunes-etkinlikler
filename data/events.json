@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:14:55.704455+00:00",
+  "updated_at": "2026-12-16T00:30:00.021661+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -184,32 +184,6 @@
       "end": "2026-12-19T23:59:00+03:00"
     },
     {
-      "id": "c589fffac92c3adc9c87",
-      "title": "Arabesk Gecesi",
-      "start": "2026-12-10T12:00:00+03:00",
-      "venue": "Tayyare Kültür Merkezi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Konser",
-      "url": "https://www.bursa.bel.tr/etkinlik/arabesk-gecesi",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FGJZKW6T2GP3HG96G20Y88.webp",
-      "end": "2026-12-15T23:59:00+03:00"
-    },
-    {
-      "id": "de5b255a095f9f207e61",
-      "title": "Arabesk Gecesi",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Tayyare Kültür Merkezi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Konser",
-      "url": "https://www.bursa.bel.tr/etkinlik/arabesk-gecesi",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FGJZKW6T2GP3HG96G20Y88.webp",
-      "end": "2026-12-15T23:59:00+03:00"
-    },
-    {
       "id": "e3077c111daa48072813",
       "title": "'Virtüöz' Giuseppe Gibboni Konseri",
       "start": "2026-12-11T12:00:00+03:00",
@@ -236,6 +210,19 @@
       "end": "2026-12-28T23:59:00+03:00"
     },
     {
+      "id": "b3d60f397255bbc01f43",
+      "title": "“700. Yıl Söyleşileri”",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Tayyare Kültür Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Panel-Söyleşi",
+      "url": "https://www.bursa.bel.tr/etkinlik/700-yil-soylesileri-2",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9WA108PK976GYMCSAHHM0W9.jpeg",
+      "end": "2026-12-19T23:59:00+03:00"
+    },
+    {
       "id": "b47213c554b7334d8025",
       "title": "Yumurtalar Firarda Buz Macerası - Tayyare Çocuk Sineması",
       "start": "2026-12-11T12:00:00+03:00",
@@ -260,6 +247,19 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JC43B591VTQ45SPNGDADHW.webp",
       "end": "2026-12-20T23:59:00+03:00"
+    },
+    {
+      "id": "26c838dbce3ed83f4ba7",
+      "title": "Gönlümüzdeki Nağmeler Konseri",
+      "start": "2026-12-15T12:00:00+03:00",
+      "venue": "Yıldırım Bayezid Salonu",
+      "city": "Bursa",
+      "district": "",
+      "category": "Konser",
+      "url": "https://www.bursa.bel.tr/etkinlik/gonlumuzdeki-nagmeler-konseri-4",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9WRNFQ5RAC37T6J1QQSKEEN.webp",
+      "end": "2026-12-18T23:59:00+03:00"
     },
     {
       "id": "5f212c9b05e7fb4a4522",
