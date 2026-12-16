@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T00:30:00.021661+00:00",
+  "updated_at": "2026-12-16T15:28:09.444467+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -67,6 +67,19 @@
       "end": "2026-12-31T23:59:00+03:00"
     },
     {
+      "id": "b0792737ca50783887b5",
+      "title": "Aralık Ayı Etkinlik Takvimi",
+      "start": "2026-11-15T12:00:00+03:00",
+      "venue": "TÜM ETKİNLİKLER",
+      "city": "Bursa",
+      "district": "",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/aralik-ayi-etkinlik-takvimi",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M8R6884MGAJ402E5Z67T04AH.webp",
+      "end": "2027-01-01T23:59:00+03:00"
+    },
+    {
       "id": "7cf70b01c8c88afe46a1",
       "title": "Bursa Büyükşehir Belediyesi Kültür Sanat ve Gelişim Akademisi Tiyatro Bölümü Başvurusu",
       "start": "2026-11-30T12:00:00+03:00",
@@ -106,6 +119,19 @@
       "end": "2026-12-28T23:59:00+03:00"
     },
     {
+      "id": "40ea4dcfb3bb0237d0f9",
+      "title": "Yumurtalar Firarda Buz Macerası - Tayyare Çocuk Sineması",
+      "start": "2026-12-02T12:00:00+03:00",
+      "venue": "Tayyare Kültür Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/yumurtalar-firarda-buz-macerasi-tayyare-cocuk-sinemasi",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JBW089HZJ5DH1JS9WFENV3.webp",
+      "end": "2026-12-29T23:59:00+03:00"
+    },
+    {
       "id": "401b13b5394c6fb3b93d",
       "title": "Storytime: Kütüphanede İngilizce Masal Saati!",
       "start": "2026-12-02T12:00:00+03:00",
@@ -122,6 +148,19 @@
       "id": "bd939a5304879f345420",
       "title": "Ebeveyn & Çocuk Etkinliği: Bir Kitaba Nasıl Varılır?",
       "start": "2026-12-05T12:00:00+03:00",
+      "venue": "Bursa Şehir Kütüphanesi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Atölye",
+      "url": "https://www.bursa.bel.tr/etkinlik/ebeveyn-cocuk-etkinligi-bir-kitaba-nasil-varilir",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9J2FRA321CSHZYHJYD7TYZG.webp",
+      "end": "2026-12-26T23:59:00+03:00"
+    },
+    {
+      "id": "3c6c7132535dd374324f",
+      "title": "Ebeveyn & Çocuk Etkinliği: Bir Kitaba Nasıl Varılır?",
+      "start": "2026-12-07T12:00:00+03:00",
       "venue": "Bursa Şehir Kütüphanesi",
       "city": "Bursa",
       "district": "",
@@ -197,6 +236,19 @@
       "end": "2026-12-16T23:59:00+03:00"
     },
     {
+      "id": "df2671f60791959c3e2a",
+      "title": "Gönlümüzdeki Nağmeler Konseri",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Yıldırım Bayezid Salonu",
+      "city": "Bursa",
+      "district": "",
+      "category": "Konser",
+      "url": "https://www.bursa.bel.tr/etkinlik/gonlumuzdeki-nagmeler-konseri-4",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9WRNFQ5RAC37T6J1QQSKEEN.webp",
+      "end": "2026-12-18T23:59:00+03:00"
+    },
+    {
       "id": "30fecf114688fd7155a1",
       "title": "16. Bursa Uluslararası Fotoğraf Festivali",
       "start": "2026-12-11T12:00:00+03:00",
@@ -208,6 +260,19 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FDVHP1DT5TK5YKZA03EPF1.webp",
       "end": "2026-12-28T23:59:00+03:00"
+    },
+    {
+      "id": "c498def9e4a9fcfa1225",
+      "title": "Tayyare Aile-Çocuk Sineması: ELİO",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Tayyare Kültür Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/tayyare-aile-cocuk-sinemasi-elio",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9ZG20WGY9C60QPJ20WQ5Z9V.webp",
+      "end": "2026-12-19T23:59:00+03:00"
     },
     {
       "id": "b3d60f397255bbc01f43",
@@ -223,17 +288,17 @@
       "end": "2026-12-19T23:59:00+03:00"
     },
     {
-      "id": "b47213c554b7334d8025",
-      "title": "Yumurtalar Firarda Buz Macerası - Tayyare Çocuk Sineması",
+      "id": "927e57572656283f16b6",
+      "title": "Tayyare Mahfil! “Türklerin Müzikal Yolculuğu: Sesin, Çalgıların, Belleğin ve Şifanın İzinde”",
       "start": "2026-12-11T12:00:00+03:00",
       "venue": "Tayyare Kültür Merkezi",
       "city": "Bursa",
       "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/yumurtalar-firarda-buz-macerasi-tayyare-cocuk-sinemasi",
+      "category": "Panel-Söyleşi",
+      "url": "https://www.bursa.bel.tr/etkinlik/tayyare-mahfil-turklerin-muzikal-yolculugu-sesin-calgilarin-bellegin-ve-sifanin-izinde",
       "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JBW089HZJ5DH1JS9WFENV3.webp",
-      "end": "2026-12-29T23:59:00+03:00"
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9ZFSP0RPGR70B7ATZPJBXF2.webp",
+      "end": "2026-12-20T23:59:00+03:00"
     },
     {
       "id": "8b1d7309ead70ed1b15e",
@@ -249,6 +314,32 @@
       "end": "2026-12-20T23:59:00+03:00"
     },
     {
+      "id": "bd43060b49e9ca3bcc8b",
+      "title": "“Hayat, Edebiyat ve Düşünce Buluşmaları: İnsana Dair”",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Merinos AKKM Osmangazi Salonu",
+      "city": "Bursa",
+      "district": "",
+      "category": "Panel-Söyleşi",
+      "url": "https://www.bursa.bel.tr/etkinlik/hayat-edebiyat-ve-dusunce-bulusmalari-insana-dair",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9Z2GMZZB0K29HW9KGDQV5PJ.jpeg",
+      "end": "2026-12-28T23:59:00+03:00"
+    },
+    {
+      "id": "b47213c554b7334d8025",
+      "title": "Yumurtalar Firarda Buz Macerası - Tayyare Çocuk Sineması",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Tayyare Kültür Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/yumurtalar-firarda-buz-macerasi-tayyare-cocuk-sinemasi",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JBW089HZJ5DH1JS9WFENV3.webp",
+      "end": "2026-12-29T23:59:00+03:00"
+    },
+    {
       "id": "26c838dbce3ed83f4ba7",
       "title": "Gönlümüzdeki Nağmeler Konseri",
       "start": "2026-12-15T12:00:00+03:00",
@@ -260,6 +351,32 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9WRNFQ5RAC37T6J1QQSKEEN.webp",
       "end": "2026-12-18T23:59:00+03:00"
+    },
+    {
+      "id": "78c4f601104733e91af0",
+      "title": "ANADOLU MASALLARI – YETİŞKİNLERE YÖNELİK MASAL ANLATISI",
+      "start": "2026-12-16T12:00:00+03:00",
+      "venue": "Bursa Göç Tarihi Müzesi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/anadolu-masallari-yetiskinlere-yonelik-masal-anlatisi",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9YY1Z4VP17X6Q787K6NHB61.webp",
+      "end": "2026-12-20T23:59:00+03:00"
+    },
+    {
+      "id": "bc0e6ad572b53f0c01e5",
+      "title": "ÇARŞI CANLANIYOR",
+      "start": "2026-12-16T12:00:00+03:00",
+      "venue": "Bursa Kent Müzesi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/carsi-canlaniyor",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9YXHQTJF729HB0TZAXMZTAF.jpeg",
+      "end": "2027-01-31T23:59:00+03:00"
     },
     {
       "id": "5f212c9b05e7fb4a4522",
