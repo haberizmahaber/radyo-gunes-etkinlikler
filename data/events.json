@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:28:09.444467+00:00",
+  "updated_at": "2026-12-17T11:02:11.410216+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -223,19 +223,6 @@
       "end": "2026-12-19T23:59:00+03:00"
     },
     {
-      "id": "e3077c111daa48072813",
-      "title": "'Virtüöz' Giuseppe Gibboni Konseri",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Merinos AKKM",
-      "city": "Bursa",
-      "district": "",
-      "category": "Konser",
-      "url": "https://www.bursa.bel.tr/etkinlik/virtuoz-giuseppe-gibboni-konseri",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9J1C8VTW006GD35CNW6GQ37.png",
-      "end": "2026-12-16T23:59:00+03:00"
-    },
-    {
       "id": "df2671f60791959c3e2a",
       "title": "Gönlümüzdeki Nağmeler Konseri",
       "start": "2026-12-11T12:00:00+03:00",
@@ -314,6 +301,19 @@
       "end": "2026-12-20T23:59:00+03:00"
     },
     {
+      "id": "feae9e2ddbc298f9a904",
+      "title": "“Karanlıkta Bir Fil” müzikli anlatı ve yaratıcı oyun deneyimi!",
+      "start": "2026-12-11T12:00:00+03:00",
+      "venue": "Bursa Şehir Kütüphanesi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Atölye",
+      "url": "https://www.bursa.bel.tr/etkinlik/karanlikta-bir-fil-muzikli-anlati-ve-yaratici-oyun-deneyimi",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01MA16KX97DH44N5YCZ96B39A4.webp",
+      "end": "2026-12-21T23:59:00+03:00"
+    },
+    {
       "id": "bd43060b49e9ca3bcc8b",
       "title": "“Hayat, Edebiyat ve Düşünce Buluşmaları: İnsana Dair”",
       "start": "2026-12-11T12:00:00+03:00",
@@ -353,6 +353,19 @@
       "end": "2026-12-18T23:59:00+03:00"
     },
     {
+      "id": "358cab9aedfe83249af8",
+      "title": "Fark Et, Anla, Destek Ol!",
+      "start": "2026-12-16T12:00:00+03:00",
+      "venue": "Emek Gençlik Merkezi",
+      "city": "Bursa",
+      "district": "",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/fark-et-anla-destek-ol",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01MA1MYXG88YKRBD6E1Z9YQAR2.jpeg",
+      "end": "2026-12-22T23:59:00+03:00"
+    },
+    {
       "id": "78c4f601104733e91af0",
       "title": "ANADOLU MASALLARI – YETİŞKİNLERE YÖNELİK MASAL ANLATISI",
       "start": "2026-12-16T12:00:00+03:00",
@@ -377,6 +390,19 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9YXHQTJF729HB0TZAXMZTAF.jpeg",
       "end": "2027-01-31T23:59:00+03:00"
+    },
+    {
+      "id": "53f19a9711f2d589d3da",
+      "title": "Meydan Kadınların etkinliği devam ediyor!",
+      "start": "2026-12-16T12:00:00+03:00",
+      "venue": "Gazi Orhan Parkı",
+      "city": "Bursa",
+      "district": "",
+      "category": "Kültür & Sanat",
+      "url": "https://www.bursa.bel.tr/etkinlik/meydan-kadinlarin-etkinligi-devam-ediyor",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01MA18A7AK95DWG5NQTC2CBFDK.webp",
+      "end": "2026-12-20T23:59:00+03:00"
     },
     {
       "id": "5f212c9b05e7fb4a4522",
