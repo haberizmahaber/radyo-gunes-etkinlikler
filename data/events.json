@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:02:11.410216+00:00",
+  "updated_at": "2026-12-18T10:38:39.411592+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -405,17 +405,17 @@
       "end": "2026-12-20T23:59:00+03:00"
     },
     {
-      "id": "5f212c9b05e7fb4a4522",
-      "title": "Bursa Şehir Tiyatrosu Sersem Kocanın Kurnaz Karısı Yetişkin Tiyatro Oyunu",
-      "start": "2026-12-16T20:00:00+03:00",
-      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
+      "id": "c14a349577e2ae87cce7",
+      "title": "16.Bursa Uluslararası Fotoğraf Festivali (BursaFotoFest)",
+      "start": "2026-12-18T12:00:00+03:00",
+      "venue": "",
       "city": "Bursa",
-      "district": "İnegöl",
-      "category": "Tiyatro",
-      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/bursa-sehir-tiyatrosu-sersem-kocanin-kurnaz-karisi-yetiskin-tiyatro-oyunu-ucretsiz-biletli",
-      "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/11/23/39a1fbc6b35a87b02fdee5978716256f349ebe01.png",
-      "end": ""
+      "district": "",
+      "category": "Festival",
+      "url": "https://www.bursa.bel.tr/etkinlik/16bursa-uluslararasi-fotograf-festivali-bursafotofest",
+      "source": "https://www.bursa.bel.tr/etkinlik",
+      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01MA3Z8437V6F4KKKG5MZB03Q1.png",
+      "end": "2026-12-27T23:59:00+03:00"
     },
     {
       "id": "c695bd94f825fb73780a",
