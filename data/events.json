@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:38:39.411592+00:00",
+  "updated_at": "2026-12-19T10:08:07.765031+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -223,19 +223,6 @@
       "end": "2026-12-19T23:59:00+03:00"
     },
     {
-      "id": "df2671f60791959c3e2a",
-      "title": "Gönlümüzdeki Nağmeler Konseri",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Yıldırım Bayezid Salonu",
-      "city": "Bursa",
-      "district": "",
-      "category": "Konser",
-      "url": "https://www.bursa.bel.tr/etkinlik/gonlumuzdeki-nagmeler-konseri-4",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9WRNFQ5RAC37T6J1QQSKEEN.webp",
-      "end": "2026-12-18T23:59:00+03:00"
-    },
-    {
       "id": "30fecf114688fd7155a1",
       "title": "16. Bursa Uluslararası Fotoğraf Festivali",
       "start": "2026-12-11T12:00:00+03:00",
@@ -338,19 +325,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JBW089HZJ5DH1JS9WFENV3.webp",
       "end": "2026-12-29T23:59:00+03:00"
-    },
-    {
-      "id": "26c838dbce3ed83f4ba7",
-      "title": "Gönlümüzdeki Nağmeler Konseri",
-      "start": "2026-12-15T12:00:00+03:00",
-      "venue": "Yıldırım Bayezid Salonu",
-      "city": "Bursa",
-      "district": "",
-      "category": "Konser",
-      "url": "https://www.bursa.bel.tr/etkinlik/gonlumuzdeki-nagmeler-konseri-4",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9WRNFQ5RAC37T6J1QQSKEEN.webp",
-      "end": "2026-12-18T23:59:00+03:00"
     },
     {
       "id": "358cab9aedfe83249af8",
