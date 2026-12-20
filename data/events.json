@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:08:07.765031+00:00",
+  "updated_at": "2026-12-20T10:13:52.877088+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -210,19 +210,6 @@
       "end": "2026-12-20T23:59:00+03:00"
     },
     {
-      "id": "908d65b1bc7fdf037e54",
-      "title": "Müzelerin Toplumsal Rolü ve Sürdürülebilirlik Paneli",
-      "start": "2026-12-10T12:00:00+03:00",
-      "venue": "Merinos Akkm Muradiye Salonu",
-      "city": "Bursa",
-      "district": "",
-      "category": "Panel-Söyleşi",
-      "url": "https://www.bursa.bel.tr/etkinlik/muzelerin-toplumsal-rolu-ve-surdurulebilirlik-paneli",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FWE3D79BX4EJQRE897YT45.webp",
-      "end": "2026-12-19T23:59:00+03:00"
-    },
-    {
       "id": "30fecf114688fd7155a1",
       "title": "16. Bursa Uluslararası Fotoğraf Festivali",
       "start": "2026-12-11T12:00:00+03:00",
@@ -234,32 +221,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FDVHP1DT5TK5YKZA03EPF1.webp",
       "end": "2026-12-28T23:59:00+03:00"
-    },
-    {
-      "id": "c498def9e4a9fcfa1225",
-      "title": "Tayyare Aile-Çocuk Sineması: ELİO",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Tayyare Kültür Merkezi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/tayyare-aile-cocuk-sinemasi-elio",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9ZG20WGY9C60QPJ20WQ5Z9V.webp",
-      "end": "2026-12-19T23:59:00+03:00"
-    },
-    {
-      "id": "b3d60f397255bbc01f43",
-      "title": "“700. Yıl Söyleşileri”",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Tayyare Kültür Merkezi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Panel-Söyleşi",
-      "url": "https://www.bursa.bel.tr/etkinlik/700-yil-soylesileri-2",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9WA108PK976GYMCSAHHM0W9.jpeg",
-      "end": "2026-12-19T23:59:00+03:00"
     },
     {
       "id": "927e57572656283f16b6",
@@ -390,19 +351,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01MA3Z8437V6F4KKKG5MZB03Q1.png",
       "end": "2026-12-27T23:59:00+03:00"
-    },
-    {
-      "id": "c695bd94f825fb73780a",
-      "title": "Genel İnegöl Belediyesi Türk Sanat Müziği Korosu Konseri",
-      "start": "2026-12-18T20:00:00+03:00",
-      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
-      "city": "Bursa",
-      "district": "İnegöl",
-      "category": "Kültür & Sanat",
-      "url": "https://www.inegol.bel.tr/etkinlik/konser/inegol-belediyesi-turk-sanat-muzigi-korosu-konseri-ucretsiz-biletli",
-      "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/11/23/01e3f10707811efbf0b64f6bedf9f7bddd6b651f.png",
-      "end": ""
     },
     {
       "id": "c4f7da9182acfc8b75f0",
