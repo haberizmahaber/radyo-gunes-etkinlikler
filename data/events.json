@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:13:52.877088+00:00",
+  "updated_at": "2026-12-21T11:57:36.436030+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -78,19 +78,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M8R6884MGAJ402E5Z67T04AH.webp",
       "end": "2027-01-01T23:59:00+03:00"
-    },
-    {
-      "id": "7cf70b01c8c88afe46a1",
-      "title": "Bursa Büyükşehir Belediyesi Kültür Sanat ve Gelişim Akademisi Tiyatro Bölümü Başvurusu",
-      "start": "2026-11-30T12:00:00+03:00",
-      "venue": "",
-      "city": "Bursa",
-      "district": "",
-      "category": "Tiyatro",
-      "url": "https://www.bursa.bel.tr/etkinlik/bursa-buyuksehir-belediyesi-kultur-sanat-ve-gelisim-akademisi-tiyatro-bolumu-basvurusu",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/11/01M8PSVWFF0AXWCM0DH1S3EDE8.webp",
-      "end": "2026-12-20T23:59:00+03:00"
     },
     {
       "id": "a70337b6426d1956e50a",
@@ -197,19 +184,6 @@
       "end": "2026-12-30T23:59:00+03:00"
     },
     {
-      "id": "8843b4883c3001cc05d5",
-      "title": "Aktopraklık Arkeoloji Söyleşisi 9",
-      "start": "2026-12-10T12:00:00+03:00",
-      "venue": "Merinos Tekstil Sanayi Müzesi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Panel-Söyleşi",
-      "url": "https://www.bursa.bel.tr/etkinlik/aktopraklik-arkeoloji-soylesisi-9",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FWRN70S60SAVBA86EJB7NS.webp",
-      "end": "2026-12-20T23:59:00+03:00"
-    },
-    {
       "id": "30fecf114688fd7155a1",
       "title": "16. Bursa Uluslararası Fotoğraf Festivali",
       "start": "2026-12-11T12:00:00+03:00",
@@ -221,32 +195,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FDVHP1DT5TK5YKZA03EPF1.webp",
       "end": "2026-12-28T23:59:00+03:00"
-    },
-    {
-      "id": "927e57572656283f16b6",
-      "title": "Tayyare Mahfil! “Türklerin Müzikal Yolculuğu: Sesin, Çalgıların, Belleğin ve Şifanın İzinde”",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Tayyare Kültür Merkezi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Panel-Söyleşi",
-      "url": "https://www.bursa.bel.tr/etkinlik/tayyare-mahfil-turklerin-muzikal-yolculugu-sesin-calgilarin-bellegin-ve-sifanin-izinde",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9ZFSP0RPGR70B7ATZPJBXF2.webp",
-      "end": "2026-12-20T23:59:00+03:00"
-    },
-    {
-      "id": "8b1d7309ead70ed1b15e",
-      "title": "Tayyare Pazar Sineması!",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Tayyare Kültür Merkezi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/tayyare-pazar-sinemasi",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JC43B591VTQ45SPNGDADHW.webp",
-      "end": "2026-12-20T23:59:00+03:00"
     },
     {
       "id": "feae9e2ddbc298f9a904",
@@ -301,19 +249,6 @@
       "end": "2026-12-22T23:59:00+03:00"
     },
     {
-      "id": "78c4f601104733e91af0",
-      "title": "ANADOLU MASALLARI – YETİŞKİNLERE YÖNELİK MASAL ANLATISI",
-      "start": "2026-12-16T12:00:00+03:00",
-      "venue": "Bursa Göç Tarihi Müzesi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/anadolu-masallari-yetiskinlere-yonelik-masal-anlatisi",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9YY1Z4VP17X6Q787K6NHB61.webp",
-      "end": "2026-12-20T23:59:00+03:00"
-    },
-    {
       "id": "bc0e6ad572b53f0c01e5",
       "title": "ÇARŞI CANLANIYOR",
       "start": "2026-12-16T12:00:00+03:00",
@@ -327,19 +262,6 @@
       "end": "2027-01-31T23:59:00+03:00"
     },
     {
-      "id": "53f19a9711f2d589d3da",
-      "title": "Meydan Kadınların etkinliği devam ediyor!",
-      "start": "2026-12-16T12:00:00+03:00",
-      "venue": "Gazi Orhan Parkı",
-      "city": "Bursa",
-      "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/meydan-kadinlarin-etkinligi-devam-ediyor",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01MA18A7AK95DWG5NQTC2CBFDK.webp",
-      "end": "2026-12-20T23:59:00+03:00"
-    },
-    {
       "id": "c14a349577e2ae87cce7",
       "title": "16.Bursa Uluslararası Fotoğraf Festivali (BursaFotoFest)",
       "start": "2026-12-18T12:00:00+03:00",
@@ -351,19 +273,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01MA3Z8437V6F4KKKG5MZB03Q1.png",
       "end": "2026-12-27T23:59:00+03:00"
-    },
-    {
-      "id": "c4f7da9182acfc8b75f0",
-      "title": "Eyvah Geç Kaldım Çocuk Tiyatro Oyunu 5-12 Yaş",
-      "start": "2026-12-19T14:00:00+03:00",
-      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
-      "city": "Bursa",
-      "district": "İnegöl",
-      "category": "Tiyatro",
-      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/eyvah-gec-kaldim-cocuk-tiyatro-oyunu-5-12-yas-ucretsiz-biletli",
-      "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/11/23/55e26f3ebf807e1f44dce4656986fa7b3690eaba.png",
-      "end": ""
     },
     {
       "id": "1e8ee38174fa72cc65ba",
