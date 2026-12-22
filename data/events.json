@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:57:36.436030+00:00",
+  "updated_at": "2026-12-22T11:44:31.177461+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -195,19 +195,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FDVHP1DT5TK5YKZA03EPF1.webp",
       "end": "2026-12-28T23:59:00+03:00"
-    },
-    {
-      "id": "feae9e2ddbc298f9a904",
-      "title": "“Karanlıkta Bir Fil” müzikli anlatı ve yaratıcı oyun deneyimi!",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Bursa Şehir Kütüphanesi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Atölye",
-      "url": "https://www.bursa.bel.tr/etkinlik/karanlikta-bir-fil-muzikli-anlati-ve-yaratici-oyun-deneyimi",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01MA16KX97DH44N5YCZ96B39A4.webp",
-      "end": "2026-12-21T23:59:00+03:00"
     },
     {
       "id": "bd43060b49e9ca3bcc8b",
