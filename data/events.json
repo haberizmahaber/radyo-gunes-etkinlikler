@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:39:40.033055+00:00",
+  "updated_at": "2026-12-25T11:37:45.683354+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -247,19 +247,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01MA3Z8437V6F4KKKG5MZB03Q1.png",
       "end": "2026-12-27T23:59:00+03:00"
-    },
-    {
-      "id": "1e8ee38174fa72cc65ba",
-      "title": "“Kadın Sığınağı” Yetişkin Tiyatro Oyunu",
-      "start": "2026-12-23T20:00:00+03:00",
-      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
-      "city": "Bursa",
-      "district": "İnegöl",
-      "category": "Tiyatro",
-      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-sehir-tiyatrosu-kadin-siginagi-yetiskin-tiyatro-oyunu-ucretsiz-biletli-13-3",
-      "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/12/09/03570c17f44fa47c284fba9c2fa1c41c5358c8e1.png",
-      "end": ""
     },
     {
       "id": "671b5e7941618937bb68",
