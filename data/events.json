@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:03:32.431687+00:00",
+  "updated_at": "2026-12-27T11:14:19.666194+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -132,32 +132,6 @@
       "end": "2026-12-30T23:59:00+03:00"
     },
     {
-      "id": "bd939a5304879f345420",
-      "title": "Ebeveyn & Çocuk Etkinliği: Bir Kitaba Nasıl Varılır?",
-      "start": "2026-12-05T12:00:00+03:00",
-      "venue": "Bursa Şehir Kütüphanesi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Atölye",
-      "url": "https://www.bursa.bel.tr/etkinlik/ebeveyn-cocuk-etkinligi-bir-kitaba-nasil-varilir",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9J2FRA321CSHZYHJYD7TYZG.webp",
-      "end": "2026-12-26T23:59:00+03:00"
-    },
-    {
-      "id": "3c6c7132535dd374324f",
-      "title": "Ebeveyn & Çocuk Etkinliği: Bir Kitaba Nasıl Varılır?",
-      "start": "2026-12-07T12:00:00+03:00",
-      "venue": "Bursa Şehir Kütüphanesi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Atölye",
-      "url": "https://www.bursa.bel.tr/etkinlik/ebeveyn-cocuk-etkinligi-bir-kitaba-nasil-varilir",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9J2FRA321CSHZYHJYD7TYZG.webp",
-      "end": "2026-12-26T23:59:00+03:00"
-    },
-    {
       "id": "dbb0bf61fb5cf9b08f46",
       "title": "Fatma Özbey Güven ile “P4C: Çocuklar İçin Felsefe” Atölyesi!",
       "start": "2026-12-07T12:00:00+03:00",
@@ -247,19 +221,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01MA3Z8437V6F4KKKG5MZB03Q1.png",
       "end": "2026-12-27T23:59:00+03:00"
-    },
-    {
-      "id": "671b5e7941618937bb68",
-      "title": "Genel İnegöl Belediyesi Felsefe Seminerleri Prof. Dr. A. Kadir ÇÜÇEN ve Dr. Gizem ŞERİFOĞULLARI Akran Zorbalığına Karşı Felsefe Semineri ÜCRETSİZ BİLETSİZ Belediye Binası Konferans",
-      "start": "2026-12-25T19:00:00+03:00",
-      "venue": "",
-      "city": "Bursa",
-      "district": "İnegöl",
-      "category": "Kültür & Sanat",
-      "url": "https://www.inegol.bel.tr/etkinlik/seminer/inegol-belediyesi-felsefe-seminerleri-prof-dr-a-kadir-cucen-ve-dr-gizem-serifogullari-akran-zorbaligina-karsi-felsefe-semineri-ucretsiz-biletsiz",
-      "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/12/09/a8808e77a0441bf927793220114498e7a829eadf.jpg",
-      "end": ""
     }
   ]
 }
