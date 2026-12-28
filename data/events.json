@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:14:19.666194+00:00",
+  "updated_at": "2026-12-28T13:19:52.463184+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -208,19 +208,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9YXHQTJF729HB0TZAXMZTAF.jpeg",
       "end": "2027-01-31T23:59:00+03:00"
-    },
-    {
-      "id": "c14a349577e2ae87cce7",
-      "title": "16.Bursa Uluslararası Fotoğraf Festivali (BursaFotoFest)",
-      "start": "2026-12-18T12:00:00+03:00",
-      "venue": "",
-      "city": "Bursa",
-      "district": "",
-      "category": "Festival",
-      "url": "https://www.bursa.bel.tr/etkinlik/16bursa-uluslararasi-fotograf-festivali-bursafotofest",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01MA3Z8437V6F4KKKG5MZB03Q1.png",
-      "end": "2026-12-27T23:59:00+03:00"
     }
   ]
 }
