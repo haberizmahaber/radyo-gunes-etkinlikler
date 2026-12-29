@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:19:52.463184+00:00",
+  "updated_at": "2026-12-29T12:44:21.884846+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -93,19 +93,6 @@
       "end": "2027-01-01T23:59:00+03:00"
     },
     {
-      "id": "7048ccbbbe02d8909a8f",
-      "title": "16. Bursa Uluslararası Fotoğraf Festivali",
-      "start": "2026-12-01T12:00:00+03:00",
-      "venue": "",
-      "city": "Bursa",
-      "district": "",
-      "category": "Festival",
-      "url": "https://www.bursa.bel.tr/etkinlik/16-bursa-uluslararasi-fotograf-festivali",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FDVHP1DT5TK5YKZA03EPF1.webp",
-      "end": "2026-12-28T23:59:00+03:00"
-    },
-    {
       "id": "40ea4dcfb3bb0237d0f9",
       "title": "Yumurtalar Firarda Buz Macerası - Tayyare Çocuk Sineması",
       "start": "2026-12-02T12:00:00+03:00",
@@ -132,19 +119,6 @@
       "end": "2026-12-30T23:59:00+03:00"
     },
     {
-      "id": "dbb0bf61fb5cf9b08f46",
-      "title": "Fatma Özbey Güven ile “P4C: Çocuklar İçin Felsefe” Atölyesi!",
-      "start": "2026-12-07T12:00:00+03:00",
-      "venue": "Lala Şahin Paşa Çocuk Kütüphanesi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Atölye",
-      "url": "https://www.bursa.bel.tr/etkinlik/fatma-ozbey-guven-ile-p4c-cocuklar-icin-felsefe-atolyesi",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JBXN1MX87VM81DQFF10TF6.jpg",
-      "end": "2026-12-28T23:59:00+03:00"
-    },
-    {
       "id": "4077f8b294a52d184746",
       "title": "MUKADDES EMANETLER SERGİSİ BURSA'DA",
       "start": "2026-12-10T12:00:00+03:00",
@@ -156,32 +130,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FWM2Y8K4VYFB86APCZAK7Z.webp",
       "end": "2026-12-30T23:59:00+03:00"
-    },
-    {
-      "id": "30fecf114688fd7155a1",
-      "title": "16. Bursa Uluslararası Fotoğraf Festivali",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "",
-      "city": "Bursa",
-      "district": "",
-      "category": "Festival",
-      "url": "https://www.bursa.bel.tr/etkinlik/16-bursa-uluslararasi-fotograf-festivali",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FDVHP1DT5TK5YKZA03EPF1.webp",
-      "end": "2026-12-28T23:59:00+03:00"
-    },
-    {
-      "id": "bd43060b49e9ca3bcc8b",
-      "title": "“Hayat, Edebiyat ve Düşünce Buluşmaları: İnsana Dair”",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Merinos AKKM Osmangazi Salonu",
-      "city": "Bursa",
-      "district": "",
-      "category": "Panel-Söyleşi",
-      "url": "https://www.bursa.bel.tr/etkinlik/hayat-edebiyat-ve-dusunce-bulusmalari-insana-dair",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9Z2GMZZB0K29HW9KGDQV5PJ.jpeg",
-      "end": "2026-12-28T23:59:00+03:00"
     },
     {
       "id": "b47213c554b7334d8025",
@@ -208,6 +156,84 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9YXHQTJF729HB0TZAXMZTAF.jpeg",
       "end": "2027-01-31T23:59:00+03:00"
+    },
+    {
+      "id": "39a8beea7e93c20d189d",
+      "title": "İki Bavul Dolusu Çocuk Tiyatro Oyunu 5-12 Yaş",
+      "start": "2027-01-02T14:00:00+03:00",
+      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
+      "city": "Bursa",
+      "district": "İnegöl",
+      "category": "Tiyatro",
+      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-sehir-tiyatrosu-iki-bavul-dolusu-cocuk-tiyatro-oyunu-5-12-yas-ucretsiz-biletli",
+      "source": "https://www.inegol.bel.tr/etkinlikler",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/29/21108c795987d1ff41ef1052b2ac0ba125229f25.jpg",
+      "end": ""
+    },
+    {
+      "id": "9392618f72eb578fc8e2",
+      "title": "“Son Durak” Yetişkin Tiyatro Oyunu",
+      "start": "2027-01-06T20:00:00+03:00",
+      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
+      "city": "Bursa",
+      "district": "İnegöl",
+      "category": "Tiyatro",
+      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-sehir-tiyatrosu-son-durak-yetiskin-tiyatro-oyunu-ucretsiz-biletli-13",
+      "source": "https://www.inegol.bel.tr/etkinlikler",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/29/8cadd1ccad74fb4afebfaca44842a16471bbd65c.jpg",
+      "end": ""
+    },
+    {
+      "id": "3b88697b9b3759a1c66f",
+      "title": "Genel 1893–1940 ULUSAL BASINDA İNEGÖL SERGİSİ İnegöl Belediyesi Kent Müzesi",
+      "start": "2027-01-08T14:30:00+03:00",
+      "venue": "",
+      "city": "Bursa",
+      "district": "İnegöl",
+      "category": "Kültür & Sanat",
+      "url": "https://www.inegol.bel.tr/etkinlik/sergi/1893-1940-ulusal-basinda-inegol-sergisi",
+      "source": "https://www.inegol.bel.tr/etkinlikler",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/29/8bbd3d01bf3c62f202a282a257937363bab33d5a.jpg",
+      "end": ""
+    },
+    {
+      "id": "ed38ebb7a91e17a74690",
+      "title": "Maskara Tiyatro Zıp Zıp ile Mır Mır Çocuk Tiyatro Oyunu 5-12 Yaş",
+      "start": "2027-01-09T14:00:00+03:00",
+      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
+      "city": "Bursa",
+      "district": "İnegöl",
+      "category": "Tiyatro",
+      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/maskara-tiyatro-zip-zip-ile-mir-mir-cocuk-tiyatro-oyunu-5-12-yas-ucretsiz-biletli",
+      "source": "https://www.inegol.bel.tr/etkinlikler",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/29/f5202086a3948a1e66c20b7b1c7bd4f3e67ee528.jpg",
+      "end": ""
+    },
+    {
+      "id": "7fba836fd08e463426c7",
+      "title": "Bursa Şehir Tiyatrosu “Hisse-i Şayia” Yetişkin Tiyatro Oyunu",
+      "start": "2027-01-13T20:00:00+03:00",
+      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
+      "city": "Bursa",
+      "district": "İnegöl",
+      "category": "Tiyatro",
+      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/bursa-sehir-tiyatrosu-hisse-i-sayia-yetiskin-tiyatro-oyunu-ucretsiz-biletli-13",
+      "source": "https://www.inegol.bel.tr/etkinlikler",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/29/b47969700425e2f8bedff6736a1b08477cce8728.jpg",
+      "end": ""
+    },
+    {
+      "id": "ff859673fe1bd2ab13ed",
+      "title": "Genel İnegöl Belediyesi Türk Halk Müziği Korosu Konseri",
+      "start": "2027-01-27T20:00:00+03:00",
+      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
+      "city": "Bursa",
+      "district": "İnegöl",
+      "category": "Kültür & Sanat",
+      "url": "https://www.inegol.bel.tr/etkinlik/konser/inegol-belediyesi-turk-halk-muzigi-korosu-konseri-ucretsiz-biletli",
+      "source": "https://www.inegol.bel.tr/etkinlikler",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/29/50f39cbb42f31cdc081804244fbb9ca86878d72e.jpg",
+      "end": ""
     }
   ]
 }
