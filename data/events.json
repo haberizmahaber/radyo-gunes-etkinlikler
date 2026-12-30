@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:44:21.884846+00:00",
+  "updated_at": "2026-12-30T11:58:23.300008+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -93,19 +93,6 @@
       "end": "2027-01-01T23:59:00+03:00"
     },
     {
-      "id": "40ea4dcfb3bb0237d0f9",
-      "title": "Yumurtalar Firarda Buz Macerası - Tayyare Çocuk Sineması",
-      "start": "2026-12-02T12:00:00+03:00",
-      "venue": "Tayyare Kültür Merkezi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/yumurtalar-firarda-buz-macerasi-tayyare-cocuk-sinemasi",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JBW089HZJ5DH1JS9WFENV3.webp",
-      "end": "2026-12-29T23:59:00+03:00"
-    },
-    {
       "id": "401b13b5394c6fb3b93d",
       "title": "Storytime: Kütüphanede İngilizce Masal Saati!",
       "start": "2026-12-02T12:00:00+03:00",
@@ -130,19 +117,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FWM2Y8K4VYFB86APCZAK7Z.webp",
       "end": "2026-12-30T23:59:00+03:00"
-    },
-    {
-      "id": "b47213c554b7334d8025",
-      "title": "Yumurtalar Firarda Buz Macerası - Tayyare Çocuk Sineması",
-      "start": "2026-12-11T12:00:00+03:00",
-      "venue": "Tayyare Kültür Merkezi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/yumurtalar-firarda-buz-macerasi-tayyare-cocuk-sinemasi",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9JBW089HZJ5DH1JS9WFENV3.webp",
-      "end": "2026-12-29T23:59:00+03:00"
     },
     {
       "id": "bc0e6ad572b53f0c01e5",
@@ -223,6 +197,32 @@
       "end": ""
     },
     {
+      "id": "9a8e2e0b88b71c4d0d2f",
+      "title": "Genel İnegöl Belediyesi Felsefe Seminerleri Prof. Dr. A. Kadir ÇÜÇEN ve Dr. Gizem ŞERİFOĞULLARI Yapay Zeka Çağında İnsan Felsefe Semineri ÜCRETSİZ BİLETSİZ Belediye Binası Konferan",
+      "start": "2027-01-15T19:00:00+03:00",
+      "venue": "",
+      "city": "Bursa",
+      "district": "İnegöl",
+      "category": "Kültür & Sanat",
+      "url": "https://www.inegol.bel.tr/etkinlik/seminer/inegol-belediyesi-felsefe-seminerleri-prof-dr-a-kadir-cucen-ve-dr-gizem-serifogullari-yapay-zeka-caginda-insan-felsefe-semineri-ucretsiz-biletsiz",
+      "source": "https://www.inegol.bel.tr/etkinlikler",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/29/61cd50e14c79b36574c6d840435f926d62f4f374.jpg",
+      "end": ""
+    },
+    {
+      "id": "e5f7138edc3b5f466d1b",
+      "title": "Kayıp Sayfa Çocuk Tiyatro Oyunu 5-12 Yaş",
+      "start": "2027-01-16T14:00:00+03:00",
+      "venue": "Beşinci Mevsim Kültür Sanat Merkezi",
+      "city": "Bursa",
+      "district": "İnegöl",
+      "category": "Tiyatro",
+      "url": "https://www.inegol.bel.tr/etkinlik/tiyatro/inegol-belediyesi-sehir-tiyatrosu-kayip-sayfa-cocuk-tiyatro-oyunu-5-12-yas-ucretsiz-biletli-3",
+      "source": "https://www.inegol.bel.tr/etkinlikler",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/29/bbb5d17b9c79ada9908363d6ab29a6d1d2e9e3b3.jpg",
+      "end": ""
+    },
+    {
       "id": "ff859673fe1bd2ab13ed",
       "title": "Genel İnegöl Belediyesi Türk Halk Müziği Korosu Konseri",
       "start": "2027-01-27T20:00:00+03:00",
@@ -232,7 +232,7 @@
       "category": "Kültür & Sanat",
       "url": "https://www.inegol.bel.tr/etkinlik/konser/inegol-belediyesi-turk-halk-muzigi-korosu-konseri-ucretsiz-biletli",
       "source": "https://www.inegol.bel.tr/etkinlikler",
-      "image": "https://www.inegol.bel.tr/uploads/2026/12/29/50f39cbb42f31cdc081804244fbb9ca86878d72e.jpg",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/29/79c296445b932bc74ecbff7ccab930e0e7b56790.jpg",
       "end": ""
     }
   ]
