@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:58:23.300008+00:00",
+  "updated_at": "2026-12-31T12:27:32.880087+00:00",
   "events": [
     {
       "id": "46b8bdd4ca81f2a43482",
@@ -91,32 +91,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M8R6884MGAJ402E5Z67T04AH.webp",
       "end": "2027-01-01T23:59:00+03:00"
-    },
-    {
-      "id": "401b13b5394c6fb3b93d",
-      "title": "Storytime: Kütüphanede İngilizce Masal Saati!",
-      "start": "2026-12-02T12:00:00+03:00",
-      "venue": "Lala Şahin Paşa Çocuk Kütüphanesi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Atölye",
-      "url": "https://www.bursa.bel.tr/etkinlik/storytime-kutuphanede-ingilizce-masal-saati",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9SGVNCWXPSVM7M8QP4DBNXH.jpg",
-      "end": "2026-12-30T23:59:00+03:00"
-    },
-    {
-      "id": "4077f8b294a52d184746",
-      "title": "MUKADDES EMANETLER SERGİSİ BURSA'DA",
-      "start": "2026-12-10T12:00:00+03:00",
-      "venue": "Muradiye El Yazmaları Müzesi",
-      "city": "Bursa",
-      "district": "",
-      "category": "Sergi",
-      "url": "https://www.bursa.bel.tr/etkinlik/mukaddes-emanetler-sergisi-bursada",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M9FWM2Y8K4VYFB86APCZAK7Z.webp",
-      "end": "2026-12-30T23:59:00+03:00"
     },
     {
       "id": "bc0e6ad572b53f0c01e5",
@@ -233,6 +207,19 @@
       "url": "https://www.inegol.bel.tr/etkinlik/konser/inegol-belediyesi-turk-halk-muzigi-korosu-konseri-ucretsiz-biletli",
       "source": "https://www.inegol.bel.tr/etkinlikler",
       "image": "https://www.inegol.bel.tr/uploads/2026/12/29/79c296445b932bc74ecbff7ccab930e0e7b56790.jpg",
+      "end": ""
+    },
+    {
+      "id": "cc7b69f729901b1d9521",
+      "title": "Genel İnegöl Belediyesi Felsefe Seminerleri Prof. Dr. A. Kadir ÇÜÇEN ve Dr. Gizem ŞERİFOĞULLARI Etik Değerler Üzerine İnsan Olmanın Önemi Felsefe Semineri ÜCRETSİZ BİLETSİZ Belediy",
+      "start": "2027-01-28T19:00:00+03:00",
+      "venue": "",
+      "city": "Bursa",
+      "district": "İnegöl",
+      "category": "Kültür & Sanat",
+      "url": "https://www.inegol.bel.tr/etkinlik/seminer/inegol-belediyesi-felsefe-seminerleri-prof-dr-a-kadir-cucen-ve-dr-gizem-serifogullari-etik-degerler-uzerine-insan-olmanin-onemi-felsefe-semineri-ucretsiz-biletsiz",
+      "source": "https://www.inegol.bel.tr/etkinlikler",
+      "image": "https://www.inegol.bel.tr/uploads/2026/12/29/fbb668b262661801d3177a5d3e4417aab9c5c781.jpg",
       "end": ""
     }
   ]
