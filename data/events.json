@@ -1,19 +1,6 @@
 {
-  "updated_at": "2026-12-31T12:27:32.880087+00:00",
+  "updated_at": "2027-01-01T12:55:48.427496+00:00",
   "events": [
-    {
-      "id": "46b8bdd4ca81f2a43482",
-      "title": "Bursa'nın Fethi'nin 700. Yılı Etkinlik Programı",
-      "start": "2026-01-27T12:00:00+03:00",
-      "venue": "",
-      "city": "Bursa",
-      "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/bursanin-fethinin-700-yili-etkinlik-programi",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/etkinlik/fwz029udm6o8080.jpg",
-      "end": "2026-12-31T23:59:00+03:00"
-    },
     {
       "id": "ea1f0eba569347f5d6ce",
       "title": "Geleceği Dokuyan Fabrika Merinos",
@@ -52,19 +39,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/etkinlik/g986p9xppb4k48g.jpg",
       "end": "2027-05-08T23:59:00+03:00"
-    },
-    {
-      "id": "331c25c54852068bfe99",
-      "title": "Bakarsan Cumhuriyeti Görürsün",
-      "start": "2026-10-29T12:00:00+03:00",
-      "venue": "BURSA KENT MÜZESİ",
-      "city": "Bursa",
-      "district": "",
-      "category": "Sergi",
-      "url": "https://www.bursa.bel.tr/etkinlik/bakarsan-cumhuriyeti-gorursun",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/etkinlik/ux3t6u8m928ko4.jpg",
-      "end": "2026-12-31T23:59:00+03:00"
     },
     {
       "id": "b0792737ca50783887b5",
