@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:55:48.427496+00:00",
+  "updated_at": "2027-01-02T11:35:46.821768+00:00",
   "events": [
     {
       "id": "ea1f0eba569347f5d6ce",
@@ -39,32 +39,6 @@
       "source": "https://www.bursa.bel.tr/etkinlik",
       "image": "https://www.bursa.bel.tr/storage/medya/etkinlik/g986p9xppb4k48g.jpg",
       "end": "2027-05-08T23:59:00+03:00"
-    },
-    {
-      "id": "b0792737ca50783887b5",
-      "title": "Aralık Ayı Etkinlik Takvimi",
-      "start": "2026-11-15T12:00:00+03:00",
-      "venue": "TÜM ETKİNLİKLER",
-      "city": "Bursa",
-      "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/aralik-ayi-etkinlik-takvimi",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M8R6884MGAJ402E5Z67T04AH.webp",
-      "end": "2027-01-01T23:59:00+03:00"
-    },
-    {
-      "id": "a70337b6426d1956e50a",
-      "title": "Aralık Ayı Etkinlik Takvimi",
-      "start": "2026-11-30T12:00:00+03:00",
-      "venue": "TÜM ETKİNLİKLER",
-      "city": "Bursa",
-      "district": "",
-      "category": "Kültür & Sanat",
-      "url": "https://www.bursa.bel.tr/etkinlik/aralik-ayi-etkinlik-takvimi",
-      "source": "https://www.bursa.bel.tr/etkinlik",
-      "image": "https://www.bursa.bel.tr/storage/medya/2026/12/01M8R6884MGAJ402E5Z67T04AH.webp",
-      "end": "2027-01-01T23:59:00+03:00"
     },
     {
       "id": "bc0e6ad572b53f0c01e5",
